@@ -45,10 +45,10 @@ It trains the model and displays the generated sentence.
 The "if__name__ == "__main__":" statement
 ensures that the main function runs when the Python file is executed directly.
 # Technologies Used
-_ Python
-_ Dictionary data structure
-_ Random module
-_ Word-based tokenization
+_  Python
+_  Dictionary data structure
+_  Random module
+_  Word-based tokenization
 # Project Purpose
 The purpose of this project is to gain a practical
 understanding of language models
