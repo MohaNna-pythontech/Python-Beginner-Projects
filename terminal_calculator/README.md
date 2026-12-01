@@ -1,12 +1,12 @@
 # Terminal Calculator
 A simple command-line calculator written in Python
 # Features
--Addition,subtraction,multiplication,and division
--Handles invalid numeric input
--Handles division by zero
--Quit the program using "q"
+- Addition,subtraction,multiplication,and division
+- Handles invalid numeric input
+- Handles division by zero
+- Quit the program using "q"
 # Requirements
--Python
+- Python
 # Using
 Run the program from the terminal:
 python terminal_calculator.py
