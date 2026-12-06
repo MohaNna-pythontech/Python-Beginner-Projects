@@ -6,12 +6,12 @@ This program asks the user to enter a password.
 It compares the entered password with a predefined password and display a message
 indicating whether the login was successful or the password was incorrect.
 # Features
--Takes a password as input.
--Checks the entered password.
--Display a success or error message.
+- Takes a password as input.
+- Checks the entered password.
+- Display a success or error message.
 # How to Run
 python simple_login.py
-Example
-Enter your password:1234
-Login Successful
+- Example
+- Enter your password:1234
+- Login Successful
  
